@@ -1,0 +1,16 @@
+{
+  "name": "resume-generator",
+  "version": "1.0.0",
+  "description": "Generate professional resume as DOCX",
+  "main": "generate-resume.js",
+  "scripts": {
+    "start": "node generate-resume.js",
+    "build": "node generate-resume.js"
+  },
+  "keywords": ["resume", "docx", "document"],
+  "author": "Chukwuma Akachi Blessing",
+  "license": "MIT",
+  "dependencies": {
+    "docx": "^8.12.0"
+  }
+}
